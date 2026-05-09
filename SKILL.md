@@ -1,12 +1,6 @@
 ---
 name: stalled-issue-recovery
-description: >
-  Recover a stalled Paperclip issue. Use when assigned a task titled
-  "Recover stalled issue TEC-XXXX" (detectedInvariant: stranded_assigned_issue).
-  Diagnoses why the source issue stalled, applies the appropriate recovery action
-  across five failure paths (silent completion, adapter crash, context limit,
-  permission/tool error, unknown), and closes the recovery task with a
-  structured disposition summary.
+description: "Recover a stalled Paperclip issue. Use when assigned a task titled \"Recover stalled issue TEC-XXXX\" (detectedInvariant: stranded_assigned_issue). Diagnoses why the source issue stalled, applies the appropriate recovery action across five failure paths (silent completion, adapter crash, context limit, permission/tool error, unknown), and closes the recovery task with a structured disposition summary."
 ---
 
 # Stalled-Issue Recovery
